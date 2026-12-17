@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ReClaim — Working Prototype
 
 A functional prototype of two of ReClaim's four synopsis objectives:
@@ -85,3 +86,7 @@ server/         Express API for ReClaim demo email verification
   a frontend-only prototype.
 - Search Aggregation Engine — would need actual institutional API access, which isn't publicly
   available; a review-stage prototype like this is expected to simulate it.
+=======
+# reclaim-
+ReClaim is a digital platform that helps individuals and families discover and recover unclaimed financial assets in India, including bank deposits, EPF, insurance policies, and dividends. It offers a unified dashboard, secure document locker, claim tracking, family mapping, and AI-powered financial explanations.
+>>>>>>> 533c1873557d5f083e7e5d8a280db5ee2d104a18
