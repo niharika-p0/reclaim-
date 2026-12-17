@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # ReClaim 
 
 A functional prototype of two of ReClaim's four synopsis objectives:
