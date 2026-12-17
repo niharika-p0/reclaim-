@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# ReClaim — Working Prototype
+# ReClaim 
 
 A functional prototype of two of ReClaim's four synopsis objectives:
 
